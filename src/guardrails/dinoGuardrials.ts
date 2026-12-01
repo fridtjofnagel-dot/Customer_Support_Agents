@@ -2,6 +2,13 @@ import { Agent, InputGuardrailTripwireTriggered, run, type InputGuardrail } from
 import { z } from 'zod';
 import { model } from '../llm.ts';
 
+
+
+
+
+
+
+
 const topicCheck = new Agent({
   name: 'Topic Check',
   instructions: 'We sell dinosaurs. Decide whether the message is about dinosaurs or an order of dinosaurs.',

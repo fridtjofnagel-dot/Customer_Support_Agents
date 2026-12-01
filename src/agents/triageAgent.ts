@@ -1,10 +1,11 @@
 import { Agent, handoff, run, type RunContext } from '@openai/agents';
 import { z } from 'zod';
 import { model } from '../llm.ts';
-import {} // Agenten importiere
-import // guardrails
+import { salesAgent } from './salesAgent'; 
+import { productAgent } from './productAgent';
+import { managerAgent } from './managerAgent.ts';
 
-const triageAgent = Agent.create({
+export const triageAgent = Agent.create({
   name: 'Triage Agent',
   instructions: 'Route the customer to the right agent. Never answer yourself.',
   model,

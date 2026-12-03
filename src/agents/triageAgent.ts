@@ -3,7 +3,7 @@ import { model } from '../llm.ts';
 import { salesAgent } from './salesAgent.ts'; 
 import { productAgent } from './productAgent.ts';
 import { managerAgent } from './managerAgent.ts';
-import { dinoGuardrail } from './dinoGuardrail.ts';
+import { dinoGuardrail } from '../guardrails/dinoGuardrail.ts';
 import { removeAllTools } from '@openai/agents-core/extensions';
 
 export const triageAgent = Agent.create({
@@ -17,3 +17,6 @@ export const triageAgent = Agent.create({
     handoff(managerAgent, { inputFilter: removeAllTools })
   ]
 });
+
+
+

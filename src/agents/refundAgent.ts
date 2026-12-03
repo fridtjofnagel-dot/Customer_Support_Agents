@@ -9,6 +9,3 @@ const refundAgent = new Agent({
   model
 });
 
-
-
-// Auch hier ein Agent as a service

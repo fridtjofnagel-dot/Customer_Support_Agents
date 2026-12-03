@@ -9,3 +9,9 @@ export const echo: RequestHandler = async (req, res) => {
   const { prompt } = PromptBody.parse(req.body);
   res.json({ reply: prompt.toUpperCase() });
 };
+
+
+
+
+
+
